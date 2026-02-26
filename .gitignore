@@ -1,0 +1,17 @@
+# Flutter & Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Android/Gradle
+.gradle/
+local.properties
+
+# IDE
+.idea/
+.vscode/
+
+# Misc
+*.log
